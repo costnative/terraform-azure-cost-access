@@ -1,0 +1,5 @@
+# The subject comes from the Costnative provider's costnative_provider_trust_identity resource or the Costnative
+# console, for your organization alone.
+federated_subject = "104729000000000001"
+subscription_id   = "00000000-0000-0000-0000-000000000000"
+grant_commitments = false
